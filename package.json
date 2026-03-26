@@ -1,0 +1,20 @@
+{
+  "name": "lab8-weather-app-node-js-express-js-chungywungy",
+  "version": "1.0.0",
+  "description": "Build a web app that would ask the user to enter a city name and to output the weather temperature, description, and in image showing the current conditions using the `openweathermap.org` API. ![alt text](images/image.png)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "nodemon": "^3.1.14",
+    "session-file-store": "^1.5.0"
+  }
+}
